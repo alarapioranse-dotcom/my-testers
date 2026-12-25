@@ -214,5 +214,6 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
-  }
+  },
+  {"id": "eleni", "platform": "web", "profile": "Receptionist at a small dental clinic, 44, reads Greek, careful with new software, checks it on her own phone.", "goal": "Understand what the product does for a clinic, whether it can be used today, and how to get in touch.", "locale": "el-GR", "geo": [40.6401, 22.9444], "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light"}}
 ]
